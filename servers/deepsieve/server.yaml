@@ -11,7 +11,7 @@ meta:
     - remote
 about:
   title: DeepSieve
-  description: Turn anything you need to know into a sourced dataset that keeps itself up to date.
+  description: A second, independent AI scores each finding so you get to set the trust bar.
   icon: https://raw.githubusercontent.com/honeynudger/deepsieve-plugin/main/.claude-plugin/icon.png
 remote:
   transport_type: streamable-http
